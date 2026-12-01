@@ -1,0 +1,1540 @@
+{
+ "cfg": {
+  "ten": "Hội Doanh nghiệp phường Bình Trưng",
+  "diaChi": "Phường Bình Trưng, Thành phố Hồ Chí Minh (địa chỉ văn phòng Hội đang cập nhật)",
+  "hotline": "",
+  "zalo": "",
+  "email": "",
+  "website": "",
+  "lsTen": "Luật sư tư vấn cho hội viên",
+  "lsZalo": "",
+  "lsEmail": "",
+  "formDangKy": "",
+  "formHoi": "",
+  "zaloGroup": ""
+ },
+ "board": [
+  {
+   "cv": "Chủ tịch Hội",
+   "ten": "Phạm Văn Việt",
+   "dv": "Chủ tịch HĐQT Công ty TNHH Việt Thắng Jean",
+   "pt": "Điều hành chung, quan hệ với chính quyền phường"
+  },
+  {
+   "cv": "Phó Chủ tịch thường trực",
+   "ten": "",
+   "dv": "",
+   "pt": "Phát triển hội viên, tổ chức sự kiện"
+  },
+  {
+   "cv": "Phó Chủ tịch",
+   "ten": "",
+   "dv": "",
+   "pt": "Nhóm sản xuất"
+  },
+  {
+   "cv": "Phó Chủ tịch",
+   "ten": "",
+   "dv": "",
+   "pt": "Nhóm bất động sản, xây dựng"
+  },
+  {
+   "cv": "Phó Chủ tịch",
+   "ten": "",
+   "dv": "",
+   "pt": "Nhóm thương mại, dịch vụ"
+  },
+  {
+   "cv": "Tổng Thư ký",
+   "ten": "",
+   "dv": "",
+   "pt": "Văn phòng Hội, truyền thông, quản lý trang web"
+  },
+  {
+   "cv": "Ủy viên phụ trách pháp lý",
+   "ten": "",
+   "dv": "",
+   "pt": "Chương trình tư vấn pháp luật miễn phí cho hội viên"
+  },
+  {
+   "cv": "Ủy viên phụ trách tài chính, ngân hàng",
+   "ten": "",
+   "dv": "",
+   "pt": "Kết nối vốn, sản phẩm tín dụng cho hội viên"
+  },
+  {
+   "cv": "Ủy viên phụ trách thuế, kế toán",
+   "ten": "",
+   "dv": "",
+   "pt": "Hướng dẫn thuế, hóa đơn, báo cáo tài chính"
+  },
+  {
+   "cv": "Trưởng Ban Kiểm tra",
+   "ten": "",
+   "dv": "",
+   "pt": "Kiểm tra việc thực hiện Điều lệ, quy chế, tài chính của Hội"
+  }
+ ],
+ "sponsors": [
+  {
+   "ten": "Công ty TNHH Logistics Cát Lái Xanh",
+   "hang": "Kim cương",
+   "logo": "",
+   "url": "",
+   "tu": "2026-12-01",
+   "den": "2027-11-30",
+   "mau": 1
+  },
+  {
+   "ten": "Công ty CP Xây dựng An Khang",
+   "hang": "Vàng",
+   "logo": "",
+   "url": "",
+   "tu": "2026-12-01",
+   "den": "2027-11-30",
+   "mau": 1
+  },
+  {
+   "ten": "Công ty TNHH Giải pháp số Đông Tây",
+   "hang": "Vàng",
+   "logo": "",
+   "url": "",
+   "tu": "2026-12-01",
+   "den": "2027-11-30",
+   "mau": 1
+  },
+  {
+   "ten": "Công ty TNHH Kế toán Thuế Minh Tâm",
+   "hang": "Bạc",
+   "logo": "",
+   "url": "",
+   "tu": "2026-12-01",
+   "den": "2027-11-30",
+   "mau": 1
+  },
+  {
+   "ten": "Công ty TNHH In ấn Bao bì Phú Hưng",
+   "hang": "Bạc",
+   "logo": "",
+   "url": "",
+   "tu": "2026-12-01",
+   "den": "2027-11-30",
+   "mau": 1
+  },
+  {
+   "ten": "Nhà hàng Sen Việt",
+   "hang": "Bạc",
+   "logo": "",
+   "url": "",
+   "tu": "2026-12-01",
+   "den": "2027-11-30",
+   "mau": 1
+  },
+  {
+   "ten": "Công ty TNHH Thực phẩm Bình An",
+   "hang": "Bạc",
+   "logo": "",
+   "url": "",
+   "tu": "2026-12-01",
+   "den": "2027-11-30",
+   "mau": 1
+  }
+ ],
+ "members": [
+  {
+   "ten": "Công ty TNHH Việt Thắng Jean",
+   "nhom": "Sản xuất",
+   "nganh": "May mặc – quần jean, quần kaki",
+   "gt": "Thành lập năm 1988, chuyên sản xuất quần jean, quần kaki; sản phẩm phân phối trên thị trường trong nước và xuất khẩu sang Nhật Bản, Hoa Kỳ. Doanh nghiệp do ông Phạm Văn Việt, Chủ tịch Hội Doanh nghiệp phường Bình Trưng, làm Chủ tịch Hội đồng quản trị.",
+   "sp": "Quần jean, quần kaki nam nữ; gia công may mặc xuất khẩu",
+   "nd": "Phạm Văn Việt"
+  },
+  {
+   "ten": "Công ty TNHH Hoàng Lan",
+   "nhom": "",
+   "nganh": "Thông tin đang cập nhật",
+   "gt": "Doanh nghiệp hội viên của Hội Doanh nghiệp phường Bình Trưng. Thông tin giới thiệu về ngành nghề, sản phẩm, dịch vụ và liên hệ đang được cập nhật."
+  },
+  {
+   "ten": "Công ty TNHH Cơ khí Tân Phát",
+   "nhom": "Sản xuất",
+   "nganh": "Gia công cơ khí chính xác, khuôn mẫu",
+   "gt": "Xưởng gia công cơ khí với máy CNC, cắt laser; nhận đơn hàng chi tiết máy, khuôn mẫu cho doanh nghiệp sản xuất trong và ngoài phường. (Hồ sơ minh họa.)",
+   "sp": "Gia công CNC, cắt laser, khuôn ép nhựa",
+   "uu": "Giảm 5% đơn hàng đầu tiên cho hội viên",
+   "mau": 1
+  },
+  {
+   "ten": "Công ty CP Xây dựng An Khang",
+   "nhom": "Bất động sản, xây dựng",
+   "nganh": "Thi công nhà xưởng, văn phòng",
+   "gt": "Nhà thầu thi công, cải tạo nhà xưởng, văn phòng, cửa hàng; tư vấn hồ sơ xin phép xây dựng và nghiệm thu. (Hồ sơ minh họa.)",
+   "sp": "Thi công trọn gói, sửa chữa, cải tạo",
+   "uu": "Khảo sát, lập dự toán miễn phí",
+   "mau": 1
+  },
+  {
+   "ten": "Công ty TNHH Logistics Cát Lái Xanh",
+   "nhom": "Thương mại, dịch vụ",
+   "nganh": "Vận tải, kho bãi, khai báo hải quan",
+   "gt": "Dịch vụ vận chuyển nội địa, kho bãi gần cảng Cát Lái và khai báo hải quan cho hàng xuất nhập khẩu. (Hồ sơ minh họa.)",
+   "sp": "Vận tải container, xe tải, kho, thủ tục hải quan",
+   "uu": "Ưu đãi giá cước cho hội viên",
+   "mau": 1
+  },
+  {
+   "ten": "Công ty TNHH Thực phẩm Bình An",
+   "nhom": "Sản xuất",
+   "nganh": "Chế biến thực phẩm, suất ăn công nghiệp",
+   "gt": "Cung cấp suất ăn công nghiệp cho nhà xưởng, văn phòng; bếp ăn đạt điều kiện an toàn thực phẩm. (Hồ sơ minh họa.)",
+   "sp": "Suất ăn công nghiệp, tiệc công ty",
+   "uu": "",
+   "mau": 1
+  },
+  {
+   "ten": "Công ty TNHH Giải pháp số Đông Tây",
+   "nhom": "Thương mại, dịch vụ",
+   "nganh": "Phần mềm, chuyển đổi số",
+   "gt": "Triển khai phần mềm quản lý bán hàng, nhân sự, hóa đơn điện tử và website cho doanh nghiệp nhỏ. (Hồ sơ minh họa.)",
+   "sp": "Phần mềm quản lý, website, hóa đơn điện tử",
+   "uu": "Tặng 3 tháng sử dụng phần mềm",
+   "mau": 1
+  },
+  {
+   "ten": "Công ty TNHH Kế toán Thuế Minh Tâm",
+   "nhom": "Tư vấn, tài chính",
+   "nganh": "Kế toán, thuế, bảo hiểm xã hội",
+   "gt": "Dịch vụ kế toán trọn gói, khai thuế, quyết toán và thủ tục bảo hiểm xã hội cho doanh nghiệp siêu nhỏ, nhỏ. (Hồ sơ minh họa.)",
+   "sp": "Kế toán trọn gói, quyết toán thuế",
+   "uu": "Miễn phí rà soát sổ sách lần đầu",
+   "mau": 1
+  },
+  {
+   "ten": "Công ty TNHH In ấn Bao bì Phú Hưng",
+   "nhom": "Sản xuất",
+   "nganh": "In ấn, bao bì giấy",
+   "gt": "In offset, sản xuất thùng carton, hộp giấy, nhãn mác cho doanh nghiệp thực phẩm, may mặc. (Hồ sơ minh họa.)",
+   "sp": "Thùng carton, hộp giấy, nhãn mác",
+   "uu": "Miễn phí thiết kế mẫu hộp",
+   "mau": 1
+  },
+  {
+   "ten": "Nhà hàng Sen Việt",
+   "nhom": "Thương mại, dịch vụ",
+   "nganh": "Nhà hàng, tiệc hội nghị",
+   "gt": "Nhà hàng món Việt, nhận tổ chức tiệc tất niên, hội nghị khách hàng đến 300 khách. (Hồ sơ minh họa.)",
+   "sp": "Tiệc công ty, hội nghị, cơm văn phòng",
+   "uu": "Giảm 10% tiệc cho hội viên",
+   "mau": 1
+  }
+ ],
+ "news": [
+  {
+   "d": "2026-11-27",
+   "loai": "Hoạt động Hội",
+   "t": "Hội Doanh nghiệp phường Bình Trưng chúc mừng Giải Bình Trưng Pickleball Championship 2026",
+   "anhk": "pb2026",
+   "tom": "Ngày 27/11/2026, Giải Bình Trưng Pickleball Championship 2026 chào mừng Đại hội Thể thao toàn quốc lần thứ X năm 2026 diễn ra tại Thành phố Hồ Chí Minh. Hội Doanh nghiệp phường Bình Trưng gửi lẵng hoa chúc mừng Ban Tổ chức.",
+   "nd": "Giải Bình Trưng Pickleball Championship 2026 được tổ chức ngày 27/11/2026 tại Thành phố Hồ Chí Minh, chào mừng Đại hội Thể thao toàn quốc lần thứ X năm 2026.\nGiải có nội dung đôi nam nữ lãnh đạo, ban giám hiệu và đôi nam nữ cán bộ, công chức, viên chức, khu phố, giáo viên (dự kiến 32 cặp); nội dung MLP đồng đội nghệ sĩ – doanh nhân (dự kiến 6 đội), tạo dịp để doanh nhân giao lưu cùng cán bộ, người dân trên địa bàn.\nHội Doanh nghiệp phường Bình Trưng gửi lẵng hoa chúc mừng Ban Tổ chức. Tại giải, Ban Tổ chức trao thư cảm ơn đến các đơn vị, cá nhân đã đồng hành cùng giải đấu.\nHội khuyến khích hội viên tham gia các phong trào thể thao, văn hóa của phường; hoạt động hội thao doanh nhân sẽ được Hội thông báo trên mục Sự kiện."
+  },
+  {
+   "d": "2026-11-14",
+   "ill": "seminar",
+   "loai": "Hoạt động Hội",
+   "t": "Tọa đàm: nghĩa vụ thuế, hóa đơn của hộ kinh doanh và doanh nghiệp nhỏ",
+   "tom": "Hội viên được giải đáp vướng mắc về kê khai thuế, hóa đơn điện tử, chuẩn bị quyết toán cuối năm.",
+   "nd": "Tọa đàm dành cho hội viên là doanh nghiệp nhỏ, hộ kinh doanh trên địa bàn phường.\nNội dung tập trung vào kê khai, nộp thuế, hóa đơn điện tử và những sai sót thường gặp khi quyết toán.\nTài liệu tọa đàm được đăng tại mục Tiện ích hội viên, nhóm Kế toán, thuế, hóa đơn.",
+   "mau": 1
+  },
+  {
+   "d": "2026-11-08",
+   "ill": "handshake",
+   "loai": "Hoạt động Hội",
+   "t": "Kết nạp hội viên mới, ra mắt danh bạ hội viên trực tuyến",
+   "tom": "Ban Chấp hành trao quyết định kết nạp cho doanh nghiệp mới; hội viên được giới thiệu trên danh bạ của Hội.",
+   "nd": "Ban Chấp hành trao quyết định kết nạp và giới thiệu các hội viên mới.\nMỗi hội viên có trang giới thiệu doanh nghiệp trên danh bạ, được đăng nhu cầu giao thương và nhận ưu đãi từ hội viên khác.\nDoanh nghiệp quan tâm đăng ký tại mục Đăng ký hội viên.",
+   "mau": 1
+  },
+  {
+   "d": "2026-10-13",
+   "ill": "gala",
+   "loai": "Hoạt động Hội",
+   "t": "Gặp mặt kỷ niệm Ngày Doanh nhân Việt Nam 13/10",
+   "tom": "Hội tổ chức gặp mặt doanh nghiệp, doanh nhân trên địa bàn nhân Ngày Doanh nhân Việt Nam.",
+   "nd": "Nhân Ngày Doanh nhân Việt Nam 13/10, Hội tổ chức gặp mặt doanh nghiệp, doanh nhân trên địa bàn phường.\nBuổi gặp mặt là dịp hội viên giao lưu, chia sẻ kế hoạch kinh doanh cuối năm và đề xuất chương trình hoạt động của Hội.",
+   "mau": 1
+  },
+  {
+   "d": "2026-11-27",
+   "loai": "Hoạt động Hội",
+   "ill": "coffee",
+   "t": "Cà phê doanh nhân: chia sẻ kinh nghiệm quản lý dòng tiền, công nợ cuối năm",
+   "tom": "Hội viên gặp gỡ, trao đổi cách theo dõi công nợ, chuẩn bị dòng tiền trả lương, thưởng Tết và quyết toán cuối năm.",
+   "nd": "Buổi cà phê doanh nhân là dịp để hội viên gặp gỡ, trao danh thiếp và chia sẻ kinh nghiệm thực tế.\nChủ đề kỳ này tập trung vào quản lý công nợ, dòng tiền những tháng cuối năm, chuẩn bị chi trả lương, thưởng Tết và quyết toán.\nHội viên quan tâm chủ đề kỳ sau có thể đề xuất trên diễn đàn hoặc gửi văn phòng Hội.",
+   "mau": 1
+  },
+  {
+   "d": "2026-11-20",
+   "loai": "Hoạt động Hội",
+   "ill": "visit",
+   "t": "Ban Chấp hành thăm, làm việc với doanh nghiệp hội viên",
+   "tom": "Ban Chấp hành đến thăm một số doanh nghiệp trên địa bàn phường, ghi nhận nhu cầu về mặt bằng, vốn, lao động để kết nối hỗ trợ.",
+   "nd": "Trong chương trình thăm hội viên định kỳ, Ban Chấp hành đến thăm một số doanh nghiệp sản xuất, thương mại – dịch vụ trên địa bàn phường.\nCác doanh nghiệp chia sẻ khó khăn về mặt bằng, vốn lưu động, tuyển dụng lao động và thủ tục hành chính.\nNhững kiến nghị chung được Hội tổng hợp để trao đổi với chính quyền phường; nhu cầu hợp tác được giới thiệu tới hội viên phù hợp.",
+   "mau": 1
+  },
+  {
+   "d": "2026-12-01",
+   "loai": "Hoạt động Hội",
+   "ill": "web",
+   "t": "Ra mắt trang thông tin và ứng dụng hội viên của Hội Doanh nghiệp phường Bình Trưng",
+   "tom": "Trang của Hội đi vào hoạt động với danh bạ hội viên, diễn đàn, kết nối giao thương, tin hoạt động và các gói tiện ích cho doanh nghiệp.",
+   "nd": "Trang thông tin của Hội Doanh nghiệp phường Bình Trưng là nơi hội viên giới thiệu doanh nghiệp, trao đổi trên diễn đàn, đăng nhu cầu mua bán, hợp tác và theo dõi hoạt động của Hội.\nNgoài kênh hỏi luật sư miễn phí, hội viên dùng được các gói tiện ích: biểu mẫu Word, Excel, thủ tục hành chính, hướng dẫn quản trị, tình huống quản trị, công cụ tính, thông tin tài chính – ngân hàng, thuế, đào tạo và thư viện.\nHội viên có thể cài trang lên màn hình điện thoại để mở nhanh như một ứng dụng.",
+   "mau": 1
+  },
+  {
+   "d": "2026-09-15",
+   "loai": "Chính sách",
+   "t": "Kết nối ngân hàng – doanh nghiệp TP. Hồ Chí Minh: giải ngân 363 nghìn tỷ đồng, đạt 61,4% gói tín dụng",
+   "tom": "Số liệu đến cuối tháng 8/2026 của Ngân hàng Nhà nước chi nhánh Khu vực 2 về chương trình kết nối ngân hàng – doanh nghiệp trên địa bàn Thành phố.",
+   "url": "https://thitruongtaichinhtiente.vn/chuong-trinh-ket-noi-ngan-hang-doanh-nghiep-tren-dia-ban-tp-ho-chi-minh-giai-ngan-goi-tin-dung-dat-61-4-85559.html"
+  },
+  {
+   "d": "2026-08-25",
+   "loai": "Chính sách",
+   "t": "TP. Hồ Chí Minh: doanh nghiệp có thể vay đến 200 tỷ đồng, được hỗ trợ lãi suất đến 100%",
+   "tom": "Chương trình hướng tới doanh nghiệp khởi nghiệp, nhỏ và vừa, kèm bảo lãnh tín dụng; điều kiện cụ thể theo văn bản của chương trình.",
+   "url": "https://stockbiz.vn/tin-tuc/tp-ho-chi-minh-doanh-nghiep-co-the-vay-den-200-ty-dong-va-duoc-ho-tro-lai-suat-den-100/41570902"
+  },
+  {
+   "d": "2026-06-16",
+   "loai": "Tin địa phương",
+   "t": "Phường Bình Trưng: 485 doanh nghiệp thành lập mới, tổng vốn đăng ký 3.524 tỷ đồng",
+   "tom": "Từ đầu năm, thu ngân sách của phường vượt hơn 122% dự toán năm 2026; phường tập trung bồi thường, giải phóng mặt bằng Khu liên hợp thể thao quốc gia Rạch Chiếc, chuẩn bị cho đường sắt tốc độ cao Bắc – Nam, tuyến Bến Thành – Thủ Thiêm và nâng cấp đường Nguyễn Thị Định.",
+   "url": "https://www.sggp.org.vn/tap-trung-nguon-luc-day-nhanh-tien-do-cac-du-an-trong-diem-tai-phuong-binh-trung-post857627.html"
+  },
+  {
+   "d": "2026-05-29",
+   "loai": "Chính sách",
+   "t": "Quỹ Bảo lãnh tín dụng TP. Hồ Chí Minh bảo lãnh đến 100% khoản vay cho doanh nghiệp nhỏ và vừa",
+   "tom": "Điều lệ Quỹ ban hành kèm Quyết định 3204/QĐ-UBND, hiệu lực từ 29/5/2026: doanh nghiệp cần phương án khả thi, vốn chủ sở hữu tối thiểu 20%, không nợ thuế từ 01 năm trở lên, không nợ xấu và có ít nhất một biện pháp bảo đảm.",
+   "url": "https://daibieunhandan.vn/tp-ho-chi-minh-dieu-kien-nao-de-doanh-nghiep-vua-va-nho-duoc-bao-lanh-tin-dung-10419737.html"
+  },
+  {
+   "d": "2026-01-15",
+   "loai": "Chính sách",
+   "t": "Nghị định 20/2026/NĐ-CP hướng dẫn miễn thuế TNDN 03 năm cho doanh nghiệp nhỏ và vừa thành lập mới",
+   "tom": "Nghị định hướng dẫn Nghị quyết 198/2025/QH15: doanh nghiệp phải đáp ứng tiêu chí doanh nghiệp nhỏ và vừa và không thuộc trường hợp loại trừ mới được miễn thuế trong 03 năm kể từ ngày được cấp Giấy chứng nhận đăng ký doanh nghiệp lần đầu.",
+   "url": "https://sme.misa.vn/349989/nghi-quyet-198-mien-thue-tndn/"
+  },
+  {
+   "d": "2025-09-07",
+   "loai": "Tin địa phương",
+   "t": "Phường Bình Trưng thành lập Hiệp hội Doanh nghiệp, đồng hành cùng gần 7.000 doanh nghiệp",
+   "tom": "Báo Nhân Dân đưa tin phường Bình Trưng thực hiện phương châm \"Đồng hành doanh nghiệp, phục vụ nhân dân, nâng tầm đô thị\": gặp gỡ, lắng nghe doanh nghiệp, thành lập Hiệp hội Doanh nghiệp phường và phân nhóm hội viên theo lĩnh vực sản xuất, bất động sản, thương mại – dịch vụ để có chính sách hỗ trợ sát hơn.",
+   "url": "https://nhandan.vn/binh-trung-nang-tam-do-thi-post906514.html"
+  },
+  {
+   "d": "2025-07-01",
+   "loai": "Tin địa phương",
+   "t": "Phường Bình Trưng chính thức hoạt động sau sắp xếp đơn vị hành chính",
+   "tom": "Phường Bình Trưng được hình thành từ phường Bình Trưng Đông, phường Bình Trưng Tây và một phần phường An Phú (thành phố Thủ Đức cũ), hoạt động từ ngày 01/7/2025.",
+   "url": "https://thuvienphapluat.vn/phap-luat-nha-dat/phuong-binh-trung-tphcm-duoc-sap-nhap-tu-nhung-phuong-nao-cap-nhat-moi-nhat-11752.html"
+  }
+ ],
+ "events": [
+  {
+   "d": "2026-12-12",
+   "t": "Cà phê doanh nhân tháng 12: chuẩn bị quyết toán, chốt sổ cuối năm",
+   "loai": "Cà phê doanh nhân",
+   "gio": "07:30 – 09:30",
+   "noi": "Địa điểm đang cập nhật",
+   "mau": 1
+  },
+  {
+   "d": "2026-12-19",
+   "t": "Tọa đàm: hóa đơn điện tử và nghĩa vụ thuế năm 2027",
+   "loai": "Hội thảo",
+   "gio": "14:00 – 16:30",
+   "noi": "Địa điểm đang cập nhật",
+   "mau": 1
+  },
+  {
+   "d": "2027-01-15",
+   "t": "Gặp mặt cuối năm, tôn vinh hội viên tiêu biểu 2026",
+   "loai": "Gặp mặt",
+   "gio": "17:30",
+   "noi": "Địa điểm đang cập nhật",
+   "mau": 1
+  },
+  {
+   "d": "2027-03-20",
+   "t": "Hội thao doanh nhân Bình Trưng: pickleball, tennis",
+   "loai": "Tôn vinh",
+   "gio": "Cả ngày",
+   "noi": "Địa điểm đang cập nhật",
+   "mau": 1
+  }
+ ],
+ "deals": [
+  {
+   "loai": "Cần mua",
+   "t": "Cần mua thùng carton 3 lớp số lượng lớn, giao hằng tháng",
+   "dv": "Công ty TNHH Thực phẩm Bình An",
+   "lh": "",
+   "mau": 1
+  },
+  {
+   "loai": "Hợp tác",
+   "t": "Tìm đối tác vận chuyển hàng nội thành, xe tải 1,5 tấn",
+   "dv": "Công ty TNHH Cơ khí Tân Phát",
+   "lh": "",
+   "mau": 1
+  },
+  {
+   "loai": "Hợp tác",
+   "t": "Nhận thi công cải tạo nhà xưởng, văn phòng dịp cuối năm",
+   "dv": "Công ty CP Xây dựng An Khang",
+   "lh": "",
+   "mau": 1
+  }
+ ],
+ "offers": [
+  {
+   "dv": "Công ty TNHH Kế toán Thuế Minh Tâm",
+   "nd": "Miễn phí rà soát sổ sách kế toán lần đầu cho hội viên",
+   "hsd": "",
+   "lh": "",
+   "mau": 1
+  },
+  {
+   "dv": "Nhà hàng Sen Việt",
+   "nd": "Giảm 10% tiệc tất niên, hội nghị cho hội viên",
+   "hsd": "2027-02-28",
+   "lh": "",
+   "mau": 1
+  },
+  {
+   "dv": "Công ty TNHH Giải pháp số Đông Tây",
+   "nd": "Tặng 3 tháng sử dụng phần mềm quản lý bán hàng",
+   "hsd": "",
+   "lh": "",
+   "mau": 1
+  }
+ ],
+ "kn": [],
+ "jobs": [],
+ "forum": [
+  {
+   "cm": "Thông báo của Hội",
+   "t": "Lịch Cà phê doanh nhân quý I/2027",
+   "tg": "Văn phòng Hội",
+   "dn": "Hội Doanh nghiệp phường Bình Trưng",
+   "d": "2026-11-28",
+   "ghim": "",
+   "nd": "Văn phòng Hội dự kiến tổ chức Cà phê doanh nhân vào sáng thứ Năm cuối mỗi tháng. Hội viên đề xuất chủ đề cho từng buổi ngay dưới chủ đề này.",
+   "tl": [
+    {
+     "tg": "Chị Thu Hà",
+     "dn": "Công ty TNHH Kế toán Thuế Minh Tâm",
+     "d": "2026-11-29",
+     "nd": "Đề xuất tháng 1: chuẩn bị quyết toán thuế thu nhập cá nhân và chốt sổ năm 2026."
+    }
+   ],
+   "mau": 1
+  },
+  {
+   "cm": "Thông báo của Hội",
+   "t": "Mời hội viên cập nhật trang giới thiệu doanh nghiệp trên danh bạ",
+   "tg": "Văn phòng Hội",
+   "dn": "Hội Doanh nghiệp phường Bình Trưng",
+   "d": "2026-11-25",
+   "ghim": "",
+   "nd": "Hội viên gửi tên doanh nghiệp, ngành nghề, sản phẩm chính, người liên hệ và logo (nếu có) qua mục Gửi hồ sơ giới thiệu doanh nghiệp. Văn phòng Hội đăng trong vòng 5 ngày làm việc.",
+   "tl": [],
+   "mau": 1
+  },
+  {
+   "cm": "Thông báo của Hội",
+   "t": "Thông báo thu hội phí năm 2027",
+   "tg": "Ban Chấp hành",
+   "dn": "Hội Doanh nghiệp phường Bình Trưng",
+   "d": "2026-11-22",
+   "ghim": "",
+   "nd": "Ban Chấp hành sẽ thông báo mức hội phí, thời hạn và hình thức nộp sau khi Hội nghị Ban Chấp hành thông qua. Hội phí được quản lý, sử dụng theo Điều lệ và quy chế tài chính của Hội, công khai với hội viên.",
+   "tl": [],
+   "mau": 1
+  },
+  {
+   "cm": "Thông báo của Hội",
+   "t": "Tiếp nhận kiến nghị của doanh nghiệp gửi Hội nghị đối thoại với chính quyền phường",
+   "tg": "Ban Chấp hành",
+   "dn": "Hội Doanh nghiệp phường Bình Trưng",
+   "d": "2026-11-18",
+   "ghim": "",
+   "nd": "Hội viên gửi khó khăn, vướng mắc về thủ tục, mặt bằng, an ninh trật tự, hạ tầng qua mục Kiến nghị. Hội tổng hợp, phân loại trước buổi đối thoại.",
+   "tl": [],
+   "mau": 1
+  },
+  {
+   "cm": "Thông báo của Hội",
+   "t": "Hội viên đăng ký tham gia Hội thao doanh nhân 2027",
+   "tg": "Văn phòng Hội",
+   "dn": "Hội Doanh nghiệp phường Bình Trưng",
+   "d": "2026-11-15",
+   "ghim": "",
+   "nd": "Hội dự kiến tổ chức hội thao với các môn pickleball, tennis. Hội viên quan tâm trả lời chủ đề này: môn thi đấu, số người tham gia.",
+   "tl": [
+    {
+     "tg": "Anh Quốc Bảo",
+     "dn": "Công ty TNHH Logistics Cát Lái Xanh",
+     "d": "2026-11-16",
+     "nd": "Công ty đăng ký 2 đôi pickleball."
+    },
+    {
+     "tg": "Anh Hoàng Long",
+     "dn": "Công ty CP Xây dựng An Khang",
+     "d": "2026-11-17",
+     "nd": "Đăng ký 1 đôi tennis, 1 đôi pickleball."
+    }
+   ],
+   "mau": 1
+  },
+  {
+   "cm": "Thông báo của Hội",
+   "t": "Hướng dẫn cài trang của Hội lên màn hình điện thoại",
+   "tg": "Văn phòng Hội",
+   "dn": "Hội Doanh nghiệp phường Bình Trưng",
+   "d": "2026-11-12",
+   "ghim": "",
+   "nd": "Mở trang bằng Chrome (Android) hoặc Safari (iPhone), chọn Thêm vào màn hình chính. Sau đó trang mở nhanh như một ứng dụng.",
+   "tl": [],
+   "mau": 1
+  },
+  {
+   "cm": "Thông báo của Hội",
+   "t": "Danh sách hội viên mới kết nạp tháng 11/2026",
+   "tg": "Ban Chấp hành",
+   "dn": "Hội Doanh nghiệp phường Bình Trưng",
+   "d": "2026-11-08",
+   "ghim": "",
+   "nd": "Ban Chấp hành chào mừng các hội viên mới. Danh sách và trang giới thiệu từng doanh nghiệp đã cập nhật trên Danh bạ hội viên.",
+   "tl": [],
+   "mau": 1
+  },
+  {
+   "cm": "Thông báo của Hội",
+   "t": "Hội tuyển cộng tác viên hỗ trợ truyền thông",
+   "tg": "Văn phòng Hội",
+   "dn": "Hội Doanh nghiệp phường Bình Trưng",
+   "d": "2026-10-30",
+   "ghim": "",
+   "nd": "Hội cần 2–3 hội viên hoặc người được hội viên giới thiệu, hỗ trợ chụp ảnh, viết tin hoạt động. Liên hệ văn phòng Hội.",
+   "tl": [],
+   "mau": 1
+  },
+  {
+   "cm": "Thông báo của Hội",
+   "t": "Mời góp ý chương trình hoạt động năm 2027",
+   "tg": "Ban Chấp hành",
+   "dn": "Hội Doanh nghiệp phường Bình Trưng",
+   "d": "2026-10-20",
+   "ghim": "",
+   "nd": "Ban Chấp hành mời hội viên góp ý chương trình hoạt động năm 2027: tọa đàm, đào tạo, xúc tiến thương mại, hoạt động cộng đồng.",
+   "tl": [
+    {
+     "tg": "Chị Mai Phương",
+     "dn": "Nhà hàng Sen Việt",
+     "d": "2026-10-21",
+     "nd": "Đề nghị có buổi tập huấn an toàn thực phẩm và phòng cháy cho nhà hàng."
+    }
+   ],
+   "mau": 1
+  },
+  {
+   "cm": "Thông báo của Hội",
+   "t": "Kết quả gặp mặt Ngày Doanh nhân Việt Nam 13/10",
+   "tg": "Văn phòng Hội",
+   "dn": "Hội Doanh nghiệp phường Bình Trưng",
+   "d": "2026-10-14",
+   "ghim": "",
+   "nd": "Cảm ơn hội viên đã tham dự. Hình ảnh và nội dung buổi gặp mặt đăng tại mục Hoạt động của Hội.",
+   "tl": [],
+   "mau": 1
+  },
+  {
+   "cm": "Kinh nghiệm quản trị",
+   "t": "Kiểm soát dòng tiền những tháng cuối năm: các anh chị làm thế nào?",
+   "tg": "Anh Trọng Nghĩa",
+   "dn": "Công ty TNHH Cơ khí Tân Phát",
+   "d": "2026-11-27",
+   "ghim": "",
+   "nd": "Cuối năm vừa trả lương, thưởng Tết vừa thu hồi công nợ chậm. Mời hội viên chia sẻ cách lập kế hoạch dòng tiền theo tuần.",
+   "tl": [
+    {
+     "tg": "Chị Thu Hà",
+     "dn": "Công ty TNHH Kế toán Thuế Minh Tâm",
+     "d": "2026-11-27",
+     "nd": "Bên tôi lập bảng thu chi 13 tuần, cập nhật mỗi thứ Hai; tách riêng quỹ lương và thuế, không dùng cho mục đích khác."
+    },
+    {
+     "tg": "Anh Quốc Bảo",
+     "dn": "Công ty TNHH Logistics Cát Lái Xanh",
+     "d": "2026-11-28",
+     "nd": "Chúng tôi chốt lịch đối chiếu công nợ từ đầu tháng 11, khách nào quá hạn trên 30 ngày thì tạm dừng giao hàng mới."
+    }
+   ],
+   "mau": 1
+  },
+  {
+   "cm": "Kinh nghiệm quản trị",
+   "t": "Giao KPI cho nhân viên bán hàng sao cho công bằng?",
+   "tg": "Chị Ngọc Anh",
+   "dn": "Công ty TNHH Giải pháp số Đông Tây",
+   "d": "2026-11-24",
+   "ghim": "",
+   "nd": "Doanh nghiệp 15 nhân viên kinh doanh, muốn giao chỉ tiêu theo doanh số và thu tiền. Có nên tính thưởng theo tiền đã thu thay vì doanh số xuất hóa đơn?",
+   "tl": [
+    {
+     "tg": "Anh Trọng Nghĩa",
+     "dn": "Công ty TNHH Cơ khí Tân Phát",
+     "d": "2026-11-25",
+     "nd": "Bên tôi thưởng 70% theo tiền đã thu, 30% theo doanh số; giảm hẳn tình trạng bán chịu tràn lan."
+    }
+   ],
+   "mau": 1
+  },
+  {
+   "cm": "Kinh nghiệm quản trị",
+   "t": "Phân cấp phê duyệt chi tiêu cho doanh nghiệp nhỏ",
+   "tg": "Anh Hoàng Long",
+   "dn": "Công ty CP Xây dựng An Khang",
+   "d": "2026-11-20",
+   "ghim": "",
+   "nd": "Giám đốc đi công tác nhiều, mọi khoản chi đều chờ ký. Nên phân cấp hạn mức cho kế toán trưởng, trưởng bộ phận thế nào để vẫn kiểm soát được?",
+   "tl": [
+    {
+     "tg": "Luật sư tư vấn của Hội",
+     "dn": "Hội Doanh nghiệp phường Bình Trưng",
+     "d": "2026-11-21",
+     "nd": "Nên ban hành quy chế phân cấp bằng văn bản: hạn mức theo loại chi, người đề xuất – người duyệt – người chi tách riêng. Người không phải đại diện theo pháp luật ký hợp đồng cần có giấy ủy quyền. Tham khảo mẫu trong Tiện ích, nhóm Thành lập, quản trị công ty."
+    }
+   ],
+   "mau": 1
+  },
+  {
+   "cm": "Kinh nghiệm quản trị",
+   "t": "Kinh nghiệm chọn phần mềm quản lý bán hàng",
+   "tg": "Chị Mai Phương",
+   "dn": "Nhà hàng Sen Việt",
+   "d": "2026-11-16",
+   "ghim": "",
+   "nd": "Cửa hàng 2 điểm bán, cần quản lý tồn kho, công nợ và xuất hóa đơn điện tử từ máy tính tiền. Hội viên đang dùng phần mềm nào?",
+   "tl": [
+    {
+     "tg": "Chị Ngọc Anh",
+     "dn": "Công ty TNHH Giải pháp số Đông Tây",
+     "d": "2026-11-17",
+     "nd": "Nên chọn phần mềm kết nối được với hóa đơn điện tử khởi tạo từ máy tính tiền, có sao lưu dữ liệu và phân quyền nhân viên."
+    }
+   ],
+   "mau": 1
+  },
+  {
+   "cm": "Kinh nghiệm quản trị",
+   "t": "Kiểm kê cuối năm: làm sao để số liệu kho khớp sổ sách?",
+   "tg": "Anh Văn Phúc",
+   "dn": "Công ty TNHH In ấn Bao bì Phú Hưng",
+   "d": "2026-11-10",
+   "ghim": "",
+   "nd": "Năm nào kiểm kê cũng lệch. Mời chia sẻ cách tổ chức kiểm kê, xử lý chênh lệch thừa thiếu.",
+   "tl": [],
+   "mau": 1
+  },
+  {
+   "cm": "Kinh nghiệm quản trị",
+   "t": "Xây dựng quy trình nội bộ khi doanh nghiệp vượt 30 nhân viên",
+   "tg": "Anh Trọng Nghĩa",
+   "dn": "Công ty TNHH Cơ khí Tân Phát",
+   "d": "2026-11-05",
+   "ghim": "",
+   "nd": "Công ty đang tăng nhanh, việc gì cũng hỏi giám đốc. Nên bắt đầu viết quy trình từ bộ phận nào trước?",
+   "tl": [
+    {
+     "tg": "Anh Hoàng Long",
+     "dn": "Công ty CP Xây dựng An Khang",
+     "d": "2026-11-06",
+     "nd": "Bắt đầu từ mua hàng – thanh toán và tuyển dụng – chấm công, vì hai mảng này phát sinh tranh chấp, thất thoát nhiều nhất."
+    }
+   ],
+   "mau": 1
+  },
+  {
+   "cm": "Kinh nghiệm quản trị",
+   "t": "Giữ chân thợ tay nghề cao trong xưởng sản xuất",
+   "tg": "Anh Văn Phúc",
+   "dn": "Công ty TNHH In ấn Bao bì Phú Hưng",
+   "d": "2026-10-28",
+   "ghim": "",
+   "nd": "Thợ giỏi hay bị xưởng khác trả lương cao hơn kéo đi. Ngoài lương còn cách nào giữ người?",
+   "tl": [],
+   "mau": 1
+  },
+  {
+   "cm": "Kinh nghiệm quản trị",
+   "t": "Có nên thuê ngoài dịch vụ kế toán?",
+   "tg": "Anh Đức Thịnh",
+   "dn": "Hộ kinh doanh Đức Thịnh",
+   "d": "2026-10-22",
+   "ghim": "",
+   "nd": "Doanh nghiệp 8 người, doanh thu dưới 10 tỷ đồng/năm. Thuê kế toán dịch vụ hay tuyển kế toán nội bộ thì hợp lý hơn?",
+   "tl": [
+    {
+     "tg": "Chị Thu Hà",
+     "dn": "Công ty TNHH Kế toán Thuế Minh Tâm",
+     "d": "2026-10-23",
+     "nd": "Quy mô này thuê dịch vụ thường tiết kiệm hơn, nhưng vẫn cần một người nội bộ giữ chứng từ gốc và theo dõi thu chi hằng ngày."
+    }
+   ],
+   "mau": 1
+  },
+  {
+   "cm": "Kinh nghiệm quản trị",
+   "t": "Quản lý xe giao hàng và chi phí nhiên liệu",
+   "tg": "Anh Quốc Bảo",
+   "dn": "Công ty TNHH Logistics Cát Lái Xanh",
+   "d": "2026-10-15",
+   "ghim": "",
+   "nd": "Đội 5 xe tải nhỏ, chi phí xăng dầu, sửa chữa khó kiểm soát. Hội viên áp dụng định mức thế nào?",
+   "tl": [],
+   "mau": 1
+  },
+  {
+   "cm": "Kinh nghiệm quản trị",
+   "t": "Chuẩn bị gì khi chuyển giao điều hành cho con?",
+   "tg": "Ông Thanh Sơn",
+   "dn": "Hội viên",
+   "d": "2026-10-08",
+   "ghim": "",
+   "nd": "Tôi điều hành doanh nghiệp gia đình hơn 20 năm, muốn chuyển dần cho con trong 3 năm tới. Mời các anh chị chia sẻ kinh nghiệm.",
+   "tl": [],
+   "mau": 1
+  },
+  {
+   "cm": "Kinh nghiệm quản trị",
+   "t": "Họp giao ban hiệu quả trong 30 phút",
+   "tg": "Chị Ngọc Anh",
+   "dn": "Công ty TNHH Giải pháp số Đông Tây",
+   "d": "2026-09-30",
+   "ghim": "",
+   "nd": "Họp tuần thường kéo dài 2 tiếng mà không ra quyết định. Bên anh chị tổ chức họp giao ban thế nào?",
+   "tl": [],
+   "mau": 1
+  },
+  {
+   "cm": "Kinh nghiệm quản trị",
+   "t": "Đánh giá nhà cung cấp định kỳ",
+   "tg": "Anh Văn Phúc",
+   "dn": "Công ty TNHH In ấn Bao bì Phú Hưng",
+   "d": "2026-09-22",
+   "ghim": "",
+   "nd": "Doanh nghiệp sản xuất cần bộ tiêu chí đánh giá nhà cung cấp nguyên liệu: chất lượng, giao hàng, giá, chứng từ. Có ai dùng mẫu sẵn?",
+   "tl": [
+    {
+     "tg": "Văn phòng Hội",
+     "dn": "Hội Doanh nghiệp phường Bình Trưng",
+     "d": "2026-09-23",
+     "nd": "Mẫu phiếu đánh giá nhà cung cấp có trong Tiện ích, nhóm Mua hàng, sản xuất, kho, xuất nhập khẩu."
+    }
+   ],
+   "mau": 1
+  },
+  {
+   "cm": "Hỏi đáp kinh doanh",
+   "t": "Thời gian thử việc tối đa là bao lâu?",
+   "tg": "Chị Hồng Nhung",
+   "dn": "Công ty TNHH Thực phẩm Bình An",
+   "d": "2026-11-26",
+   "ghim": "",
+   "nd": "Công ty tuyển nhân viên kế toán tốt nghiệp đại học, muốn thử việc 3 tháng có được không?",
+   "tl": [
+    {
+     "tg": "Luật sư tư vấn của Hội",
+     "dn": "Hội Doanh nghiệp phường Bình Trưng",
+     "d": "2026-11-26",
+     "nd": "Theo Điều 25 Bộ luật Lao động 2019, thử việc với công việc cần trình độ cao đẳng trở lên tối đa 60 ngày; chỉ người quản lý doanh nghiệp mới được thử việc đến 180 ngày. Thử việc 3 tháng với kế toán là vượt mức. Lương thử việc ít nhất bằng 85% lương của công việc đó (Điều 26)."
+    }
+   ],
+   "mau": 1
+  },
+  {
+   "cm": "Hỏi đáp kinh doanh",
+   "t": "Nhân viên nghỉ việc có được trả tiền phép năm chưa nghỉ?",
+   "tg": "Anh Trọng Nghĩa",
+   "dn": "Công ty TNHH Cơ khí Tân Phát",
+   "d": "2026-11-21",
+   "ghim": "",
+   "nd": "Nhân viên làm 2 năm, nghỉ việc còn 7 ngày phép chưa nghỉ. Công ty có phải trả tiền không?",
+   "tl": [
+    {
+     "tg": "Luật sư tư vấn của Hội",
+     "dn": "Hội Doanh nghiệp phường Bình Trưng",
+     "d": "2026-11-21",
+     "nd": "Có. Khoản 3 Điều 113 Bộ luật Lao động 2019: người lao động thôi việc, bị mất việc làm mà chưa nghỉ hằng năm hoặc chưa nghỉ hết thì được người sử dụng lao động thanh toán tiền lương cho những ngày chưa nghỉ."
+    }
+   ],
+   "mau": 1
+  },
+  {
+   "cm": "Hỏi đáp kinh doanh",
+   "t": "Khách hàng chậm thanh toán 4 tháng, đòi lãi chậm trả thế nào?",
+   "tg": "Anh Văn Phúc",
+   "dn": "Công ty TNHH In ấn Bao bì Phú Hưng",
+   "d": "2026-11-17",
+   "ghim": "",
+   "nd": "Hợp đồng mua bán không ghi lãi chậm trả. Công ty có được tính lãi không và tính theo mức nào?",
+   "tl": [
+    {
+     "tg": "Luật sư tư vấn của Hội",
+     "dn": "Hội Doanh nghiệp phường Bình Trưng",
+     "d": "2026-11-18",
+     "nd": "Với hợp đồng thương mại, Điều 306 Luật Thương mại 2005 cho bên bị vi phạm quyền yêu cầu trả lãi trên số tiền chậm trả theo lãi suất nợ quá hạn trung bình trên thị trường tại thời điểm thanh toán, trừ khi hai bên có thỏa thuận khác. Nên gửi văn bản đối chiếu công nợ và đề nghị thanh toán để có chứng cứ. Công cụ tính lãi chậm trả có trong Tiện ích, nhóm Bán hàng, hợp đồng, công nợ."
+    }
+   ],
+   "mau": 1
+  },
+  {
+   "cm": "Hỏi đáp kinh doanh",
+   "t": "Tin nhắn Zalo có dùng làm chứng cứ đòi nợ được không?",
+   "tg": "Chị Mai Phương",
+   "dn": "Nhà hàng Sen Việt",
+   "d": "2026-11-12",
+   "ghim": "",
+   "nd": "Khách chỉ xác nhận đơn hàng và hẹn trả tiền qua Zalo, không ký biên bản. Nếu kiện thì tin nhắn này có giá trị không?",
+   "tl": [
+    {
+     "tg": "Luật sư tư vấn của Hội",
+     "dn": "Hội Doanh nghiệp phường Bình Trưng",
+     "d": "2026-11-13",
+     "nd": "Thông điệp dữ liệu điện tử là một nguồn chứng cứ theo Điều 94 Bộ luật Tố tụng dân sự 2015. Nên lưu giữ nguyên tin nhắn, chụp màn hình có tên tài khoản, số điện thoại, thời gian; khi cần có thể lập vi bằng để tăng giá trị chứng minh."
+    }
+   ],
+   "mau": 1
+  },
+  {
+   "cm": "Hỏi đáp kinh doanh",
+   "t": "Phạt vi phạm hợp đồng tối đa bao nhiêu phần trăm?",
+   "tg": "Anh Hoàng Long",
+   "dn": "Công ty CP Xây dựng An Khang",
+   "d": "2026-11-08",
+   "ghim": "",
+   "nd": "Đối tác giao hàng trễ 20 ngày. Hợp đồng ghi phạt 15% giá trị hợp đồng có hợp lệ không?",
+   "tl": [
+    {
+     "tg": "Luật sư tư vấn của Hội",
+     "dn": "Hội Doanh nghiệp phường Bình Trưng",
+     "d": "2026-11-09",
+     "nd": "Với hợp đồng thương mại, Điều 301 Luật Thương mại 2005 giới hạn mức phạt không quá 8% giá trị phần nghĩa vụ bị vi phạm. Thỏa thuận 15% chỉ được chấp nhận trong giới hạn 8%. Riêng hợp đồng xây dựng có quy định riêng, cần xem loại hợp đồng cụ thể."
+    }
+   ],
+   "mau": 1
+  },
+  {
+   "cm": "Hỏi đáp kinh doanh",
+   "t": "Có bắt buộc ký hợp đồng lao động với người làm thời vụ 1 tháng không?",
+   "tg": "Chị Mai Phương",
+   "dn": "Nhà hàng Sen Việt",
+   "d": "2026-11-03",
+   "ghim": "",
+   "nd": "Mùa cao điểm cần thuê thêm 5 người phụ bếp trong 1 tháng.",
+   "tl": [
+    {
+     "tg": "Luật sư tư vấn của Hội",
+     "dn": "Hội Doanh nghiệp phường Bình Trưng",
+     "d": "2026-11-03",
+     "nd": "Có. Bộ luật Lao động 2019 không còn hợp đồng thời vụ; công việc có trả lương, có quản lý là quan hệ lao động. Hợp đồng dưới 1 tháng có thể giao kết bằng lời nói (trừ một số trường hợp tại Điều 18), nhưng nên ký văn bản để rõ lương, giờ làm, trách nhiệm."
+    }
+   ],
+   "mau": 1
+  },
+  {
+   "cm": "Hỏi đáp kinh doanh",
+   "t": "Doanh nghiệp từ bao nhiêu lao động phải có nội quy lao động bằng văn bản?",
+   "tg": "Anh Đức Thịnh",
+   "dn": "Hộ kinh doanh Đức Thịnh",
+   "d": "2026-10-29",
+   "ghim": "",
+   "nd": "Công ty hiện có 12 nhân viên.",
+   "tl": [
+    {
+     "tg": "Luật sư tư vấn của Hội",
+     "dn": "Hội Doanh nghiệp phường Bình Trưng",
+     "d": "2026-10-29",
+     "nd": "Từ 10 người lao động trở lên phải có nội quy lao động bằng văn bản (khoản 1 Điều 118 Bộ luật Lao động 2019) và đăng ký với cơ quan chuyên môn về lao động cấp tỉnh (Điều 119). Mẫu nội quy có trong Tiện ích, nhóm Nhân sự, tiền lương, bảo hiểm."
+    }
+   ],
+   "mau": 1
+  },
+  {
+   "cm": "Hỏi đáp kinh doanh",
+   "t": "Làm thêm giờ tối đa bao nhiêu giờ một tháng?",
+   "tg": "Anh Trọng Nghĩa",
+   "dn": "Công ty TNHH Cơ khí Tân Phát",
+   "d": "2026-10-24",
+   "ghim": "",
+   "nd": "Xưởng đang chạy đơn hàng Tết, cần công nhân tăng ca.",
+   "tl": [
+    {
+     "tg": "Luật sư tư vấn của Hội",
+     "dn": "Hội Doanh nghiệp phường Bình Trưng",
+     "d": "2026-10-24",
+     "nd": "Theo Điều 107 Bộ luật Lao động 2019: làm thêm không quá 50% số giờ làm bình thường trong ngày, không quá 40 giờ trong 1 tháng và không quá 200 giờ trong 1 năm; một số ngành, nghề được đến 300 giờ/năm. Phải có sự đồng ý của người lao động."
+    }
+   ],
+   "mau": 1
+  },
+  {
+   "cm": "Hỏi đáp kinh doanh",
+   "t": "Cho thuê lại một phần nhà xưởng có cần bổ sung ngành nghề không?",
+   "tg": "Anh Văn Phúc",
+   "dn": "Công ty TNHH In ấn Bao bì Phú Hưng",
+   "d": "2026-10-18",
+   "ghim": "",
+   "nd": "Công ty có nhà xưởng thuê dài hạn, muốn cho doanh nghiệp khác thuê lại 300 m².",
+   "tl": [],
+   "mau": 1
+  },
+  {
+   "cm": "Hỏi đáp kinh doanh",
+   "t": "Bán hàng trên sàn thương mại điện tử cần đăng ký gì?",
+   "tg": "Chị Hồng Nhung",
+   "dn": "Công ty TNHH Thực phẩm Bình An",
+   "d": "2026-10-11",
+   "ghim": "",
+   "nd": "Doanh nghiệp sản xuất bánh muốn mở gian hàng trên sàn.",
+   "tl": [
+    {
+     "tg": "Văn phòng Hội",
+     "dn": "Hội Doanh nghiệp phường Bình Trưng",
+     "d": "2026-10-12",
+     "nd": "Xem thủ tục Website, ứng dụng bán hàng; bán trên sàn thương mại điện tử trong Tiện ích, nhóm Bán hàng, hợp đồng, công nợ. Sản phẩm thực phẩm cần lưu ý thêm tự công bố sản phẩm và ghi nhãn."
+    }
+   ],
+   "mau": 1
+  },
+  {
+   "cm": "Hỏi đáp kinh doanh",
+   "t": "Thuê người nước ngoài làm chuyên gia cần những gì?",
+   "tg": "Anh Hoàng Long",
+   "dn": "Công ty CP Xây dựng An Khang",
+   "d": "2026-10-02",
+   "ghim": "",
+   "nd": "Công ty muốn thuê kỹ sư người Hàn Quốc làm 6 tháng.",
+   "tl": [],
+   "mau": 1
+  },
+  {
+   "cm": "Hỏi đáp kinh doanh",
+   "t": "Có nên ký hợp đồng nguyên tắc với khách mua hàng thường xuyên?",
+   "tg": "Anh Quốc Bảo",
+   "dn": "Công ty TNHH Logistics Cát Lái Xanh",
+   "d": "2026-09-25",
+   "ghim": "",
+   "nd": "Khách đặt hàng mỗi tuần qua điện thoại, mỗi lần ký hợp đồng rất mất thời gian.",
+   "tl": [
+    {
+     "tg": "Luật sư tư vấn của Hội",
+     "dn": "Hội Doanh nghiệp phường Bình Trưng",
+     "d": "2026-09-26",
+     "nd": "Nên ký hợp đồng nguyên tắc quy định giá, phương thức đặt hàng, giao nhận, thanh toán, lãi chậm trả, giải quyết tranh chấp; từng đơn hàng chỉ cần xác nhận bằng email hoặc tin nhắn. Lưu giữ các xác nhận này làm chứng cứ."
+    }
+   ],
+   "mau": 1
+  },
+  {
+   "cm": "Chính sách, thủ tục",
+   "t": "Hộ kinh doanh không còn nộp thuế khoán: chuẩn bị gì?",
+   "tg": "Anh Đức Thịnh",
+   "dn": "Hộ kinh doanh Đức Thịnh",
+   "d": "2026-11-27",
+   "ghim": "",
+   "nd": "Hộ kinh doanh ăn uống trên địa bàn phường hỏi cách kê khai thuế và dùng hóa đơn từ năm 2026.",
+   "tl": [
+    {
+     "tg": "Chị Thu Hà",
+     "dn": "Công ty TNHH Kế toán Thuế Minh Tâm",
+     "d": "2026-11-28",
+     "nd": "Nên đăng ký hóa đơn điện tử khởi tạo từ máy tính tiền, ghi chép doanh thu hằng ngày, tách tài khoản kinh doanh với tài khoản cá nhân. Hội có tọa đàm về nội dung này, xem mục Sự kiện."
+    }
+   ],
+   "mau": 1
+  },
+  {
+   "cm": "Chính sách, thủ tục",
+   "t": "Thay đổi người đại diện theo pháp luật phải thông báo trong bao lâu?",
+   "tg": "Anh Hoàng Long",
+   "dn": "Công ty CP Xây dựng An Khang",
+   "d": "2026-11-23",
+   "ghim": "",
+   "nd": "Công ty TNHH một thành viên đổi giám đốc.",
+   "tl": [
+    {
+     "tg": "Luật sư tư vấn của Hội",
+     "dn": "Hội Doanh nghiệp phường Bình Trưng",
+     "d": "2026-11-23",
+     "nd": "Doanh nghiệp đăng ký thay đổi nội dung đăng ký doanh nghiệp trong 10 ngày kể từ ngày có thay đổi (Điều 31 Luật Doanh nghiệp 2020). Hồ sơ và các bước có trong Tiện ích, nhóm Thành lập, quản trị công ty."
+    }
+   ],
+   "mau": 1
+  },
+  {
+   "cm": "Chính sách, thủ tục",
+   "t": "Tạm ngừng kinh doanh phải báo trước mấy ngày?",
+   "tg": "Chị Ngọc Anh",
+   "dn": "Công ty TNHH Giải pháp số Đông Tây",
+   "d": "2026-11-19",
+   "ghim": "",
+   "nd": "Công ty muốn tạm ngừng 6 tháng từ đầu năm 2027.",
+   "tl": [
+    {
+     "tg": "Luật sư tư vấn của Hội",
+     "dn": "Hội Doanh nghiệp phường Bình Trưng",
+     "d": "2026-11-19",
+     "nd": "Thông báo bằng văn bản cho cơ quan đăng ký kinh doanh chậm nhất 3 ngày làm việc trước ngày tạm ngừng (khoản 1 Điều 206 Luật Doanh nghiệp 2020). Trong thời gian tạm ngừng vẫn phải nộp đủ thuế còn nợ và tiếp tục thực hiện hợp đồng đã ký, trừ khi có thỏa thuận khác."
+    }
+   ],
+   "mau": 1
+  },
+  {
+   "cm": "Chính sách, thủ tục",
+   "t": "Thủ tục hoàn thuế giá trị gia tăng cho hàng xuất khẩu",
+   "tg": "Anh Quốc Bảo",
+   "dn": "Công ty TNHH Logistics Cát Lái Xanh",
+   "d": "2026-11-14",
+   "ghim": "",
+   "nd": "Công ty lần đầu xuất khẩu, số thuế GTGT đầu vào lớn. Cần chuẩn bị hồ sơ gì?",
+   "tl": [],
+   "mau": 1
+  },
+  {
+   "cm": "Chính sách, thủ tục",
+   "t": "Đăng ký nội quy lao động ở đâu sau khi sáp nhập phường?",
+   "tg": "Chị Hồng Nhung",
+   "dn": "Công ty TNHH Thực phẩm Bình An",
+   "d": "2026-11-09",
+   "ghim": "",
+   "nd": "Trước nộp ở quận, nay nộp ở đâu?",
+   "tl": [
+    {
+     "tg": "Văn phòng Hội",
+     "dn": "Hội Doanh nghiệp phường Bình Trưng",
+     "d": "2026-11-10",
+     "nd": "Xem thủ tục Đăng ký nội quy lao động trong Tiện ích, nhóm Nhân sự, tiền lương, bảo hiểm: mục Nơi nộp đã cập nhật theo tổ chức chính quyền hai cấp."
+    }
+   ],
+   "mau": 1
+  },
+  {
+   "cm": "Chính sách, thủ tục",
+   "t": "Hồ sơ phòng cháy chữa cháy cho nhà xưởng dưới 1.000 m²",
+   "tg": "Anh Văn Phúc",
+   "dn": "Công ty TNHH In ấn Bao bì Phú Hưng",
+   "d": "2026-11-04",
+   "ghim": "",
+   "nd": "Xưởng in 800 m², có cần thẩm định thiết kế không?",
+   "tl": [],
+   "mau": 1
+  },
+  {
+   "cm": "Chính sách, thủ tục",
+   "t": "Đăng ký nhãn hiệu cho sản phẩm mới mất bao lâu?",
+   "tg": "Chị Hồng Nhung",
+   "dn": "Công ty TNHH Thực phẩm Bình An",
+   "d": "2026-10-27",
+   "ghim": "",
+   "nd": "Công ty muốn đăng ký nhãn hiệu cho dòng bánh mới trước khi bán.",
+   "tl": [],
+   "mau": 1
+  },
+  {
+   "cm": "Chính sách, thủ tục",
+   "t": "Xử lý hóa đơn điện tử đã lập sai mã số thuế người mua",
+   "tg": "Chị Thu Hà",
+   "dn": "Công ty TNHH Kế toán Thuế Minh Tâm",
+   "d": "2026-10-21",
+   "ghim": "",
+   "nd": "Kế toán lập sai mã số thuế khách hàng, đã gửi cho khách.",
+   "tl": [],
+   "mau": 1
+  },
+  {
+   "cm": "Chính sách, thủ tục",
+   "t": "Kê khai chủ sở hữu hưởng lợi của doanh nghiệp",
+   "tg": "Anh Trọng Nghĩa",
+   "dn": "Công ty TNHH Cơ khí Tân Phát",
+   "d": "2026-10-14",
+   "ghim": "",
+   "nd": "Nghe nói doanh nghiệp phải kê khai thông tin chủ sở hữu hưởng lợi. Doanh nghiệp đang hoạt động thì làm khi nào?",
+   "tl": [
+    {
+     "tg": "Văn phòng Hội",
+     "dn": "Hội Doanh nghiệp phường Bình Trưng",
+     "d": "2026-10-15",
+     "nd": "Xem thủ tục Kê khai, thông báo chủ sở hữu hưởng lợi trong Tiện ích, nhóm Thành lập, quản trị công ty."
+    }
+   ],
+   "mau": 1
+  },
+  {
+   "cm": "Chính sách, thủ tục",
+   "t": "Vay vốn ưu đãi cho doanh nghiệp nhỏ và vừa: cần điều kiện gì?",
+   "tg": "Anh Trọng Nghĩa",
+   "dn": "Công ty TNHH Cơ khí Tân Phát",
+   "d": "2026-10-06",
+   "ghim": "",
+   "nd": "Doanh nghiệp muốn vay đầu tư máy móc, nghe nói có quỹ bảo lãnh tín dụng.",
+   "tl": [],
+   "mau": 1
+  },
+  {
+   "cm": "Chính sách, thủ tục",
+   "t": "Giấy phép môi trường hay đăng ký môi trường?",
+   "tg": "Anh Văn Phúc",
+   "dn": "Công ty TNHH In ấn Bao bì Phú Hưng",
+   "d": "2026-09-29",
+   "ghim": "",
+   "nd": "Xưởng sản xuất bao bì có phát sinh nước thải in ấn, không rõ thuộc diện nào.",
+   "tl": [],
+   "mau": 1
+  },
+  {
+   "cm": "Chính sách, thủ tục",
+   "t": "Chuyển địa chỉ trụ sở sang phường khác cần làm gì?",
+   "tg": "Chị Ngọc Anh",
+   "dn": "Công ty TNHH Giải pháp số Đông Tây",
+   "d": "2026-09-18",
+   "ghim": "",
+   "nd": "Công ty chuyển trụ sở trong Thành phố.",
+   "tl": [],
+   "mau": 1
+  },
+  {
+   "cm": "Giao lưu hội viên",
+   "t": "Giới thiệu: Công ty TNHH Logistics Cát Lái Xanh",
+   "tg": "Anh Quốc Bảo",
+   "dn": "Công ty TNHH Logistics Cát Lái Xanh",
+   "d": "2026-11-26",
+   "ghim": "",
+   "nd": "Chúng tôi cung cấp vận tải container, xe tải nội thành, kho gần cảng Cát Lái. Sẵn sàng hỗ trợ hội viên giá ưu đãi.",
+   "tl": [
+    {
+     "tg": "Anh Văn Phúc",
+     "dn": "Công ty TNHH In ấn Bao bì Phú Hưng",
+     "d": "2026-11-26",
+     "nd": "Bên tôi cần vận chuyển thùng carton hằng tuần, sẽ liên hệ anh."
+    }
+   ],
+   "mau": 1
+  },
+  {
+   "cm": "Giao lưu hội viên",
+   "t": "Tìm đối tác cung cấp suất ăn công nghiệp cho 80 công nhân",
+   "tg": "Anh Trọng Nghĩa",
+   "dn": "Công ty TNHH Cơ khí Tân Phát",
+   "d": "2026-11-22",
+   "ghim": "",
+   "nd": "Xưởng cần suất ăn trưa, giao tận nơi, có hồ sơ an toàn thực phẩm.",
+   "tl": [
+    {
+     "tg": "Chị Hồng Nhung",
+     "dn": "Công ty TNHH Thực phẩm Bình An",
+     "d": "2026-11-22",
+     "nd": "Bình An nhận suất ăn công nghiệp, xin phép liên hệ báo giá."
+    }
+   ],
+   "mau": 1
+  },
+  {
+   "cm": "Giao lưu hội viên",
+   "t": "Hội viên nào có phòng họp cho thuê khoảng 50 chỗ?",
+   "tg": "Chị Ngọc Anh",
+   "dn": "Công ty TNHH Giải pháp số Đông Tây",
+   "d": "2026-11-18",
+   "ghim": "",
+   "nd": "Cần tổ chức hội nghị khách hàng nửa ngày trong tháng 12.",
+   "tl": [
+    {
+     "tg": "Chị Mai Phương",
+     "dn": "Nhà hàng Sen Việt",
+     "d": "2026-11-19",
+     "nd": "Nhà hàng có phòng tiệc 120 chỗ, có máy chiếu, ưu đãi 10% cho hội viên."
+    }
+   ],
+   "mau": 1
+  },
+  {
+   "cm": "Giao lưu hội viên",
+   "t": "Kết nối mua chung văn phòng phẩm, vật tư tiêu hao",
+   "tg": "Anh Hoàng Long",
+   "dn": "Công ty CP Xây dựng An Khang",
+   "d": "2026-11-13",
+   "ghim": "",
+   "nd": "Đề xuất các hội viên gom đơn mua văn phòng phẩm, bảo hộ lao động để được giá tốt.",
+   "tl": [],
+   "mau": 1
+  },
+  {
+   "cm": "Giao lưu hội viên",
+   "t": "Giao lưu pickleball sáng Chủ nhật",
+   "tg": "Anh Quốc Bảo",
+   "dn": "Công ty TNHH Logistics Cát Lái Xanh",
+   "d": "2026-11-29",
+   "ghim": "",
+   "nd": "Một nhóm hội viên chơi pickleball sáng Chủ nhật, mời anh chị tham gia giao lưu.",
+   "tl": [
+    {
+     "tg": "Anh Hoàng Long",
+     "dn": "Công ty CP Xây dựng An Khang",
+     "d": "2026-11-29",
+     "nd": "Tôi tham gia."
+    }
+   ],
+   "mau": 1
+  },
+  {
+   "cm": "Giao lưu hội viên",
+   "t": "Cần thợ điện công nghiệp sửa chữa tủ điều khiển",
+   "tg": "Anh Văn Phúc",
+   "dn": "Công ty TNHH In ấn Bao bì Phú Hưng",
+   "d": "2026-11-02",
+   "ghim": "",
+   "nd": "Xưởng cần thợ có chứng chỉ, làm ngoài giờ.",
+   "tl": [],
+   "mau": 1
+  },
+  {
+   "cm": "Giao lưu hội viên",
+   "t": "Giới thiệu: Công ty TNHH Kế toán Thuế Minh Tâm",
+   "tg": "Chị Thu Hà",
+   "dn": "Công ty TNHH Kế toán Thuế Minh Tâm",
+   "d": "2026-10-26",
+   "ghim": "",
+   "nd": "Dịch vụ kế toán trọn gói, quyết toán thuế, bảo hiểm xã hội cho doanh nghiệp siêu nhỏ, nhỏ. Miễn phí rà soát sổ sách lần đầu cho hội viên.",
+   "tl": [],
+   "mau": 1
+  },
+  {
+   "cm": "Giao lưu hội viên",
+   "t": "Tìm nhà cung cấp in hộp quà Tết số lượng 2.000 hộp",
+   "tg": "Chị Hồng Nhung",
+   "dn": "Công ty TNHH Thực phẩm Bình An",
+   "d": "2026-10-19",
+   "ghim": "",
+   "nd": "Cần in hộp giấy cứng, giao trước ngày 15/12.",
+   "tl": [
+    {
+     "tg": "Anh Văn Phúc",
+     "dn": "Công ty TNHH In ấn Bao bì Phú Hưng",
+     "d": "2026-10-19",
+     "nd": "Phú Hưng nhận in, miễn phí thiết kế mẫu hộp cho hội viên."
+    }
+   ],
+   "mau": 1
+  },
+  {
+   "cm": "Giao lưu hội viên",
+   "t": "Chia sẻ kinh nghiệm tham gia hội chợ triển lãm",
+   "tg": "Chị Hồng Nhung",
+   "dn": "Công ty TNHH Thực phẩm Bình An",
+   "d": "2026-10-10",
+   "ghim": "",
+   "nd": "Lần đầu tham gia hội chợ ngành thực phẩm, cần lưu ý gì về gian hàng và hợp đồng thuê?",
+   "tl": [],
+   "mau": 1
+  },
+  {
+   "cm": "Giao lưu hội viên",
+   "t": "Hội viên giới thiệu ứng viên kế toán tổng hợp",
+   "tg": "Anh Hoàng Long",
+   "dn": "Công ty CP Xây dựng An Khang",
+   "d": "2026-09-27",
+   "ghim": "",
+   "nd": "Công ty cần tuyển kế toán tổng hợp có 3 năm kinh nghiệm, làm việc tại phường.",
+   "tl": [],
+   "mau": 1
+  },
+  {
+   "cm": "Giao lưu hội viên",
+   "t": "Gặp mặt hội viên ngành sản xuất",
+   "tg": "Anh Trọng Nghĩa",
+   "dn": "Công ty TNHH Cơ khí Tân Phát",
+   "d": "2026-09-20",
+   "ghim": "",
+   "nd": "Đề xuất lập nhóm hội viên ngành sản xuất, gặp mặt mỗi quý để chia sẻ đơn hàng, nhân lực.",
+   "tl": [
+    {
+     "tg": "Văn phòng Hội",
+     "dn": "Hội Doanh nghiệp phường Bình Trưng",
+     "d": "2026-09-21",
+     "nd": "Văn phòng Hội ghi nhận, sẽ đưa vào chương trình năm 2027."
+    }
+   ],
+   "mau": 1
+  },
+  {
+   "cm": "Góp ý cho Hội",
+   "t": "Góp ý giao diện trang thông tin của Hội",
+   "tg": "Văn phòng Hội",
+   "dn": "Hội Doanh nghiệp phường Bình Trưng",
+   "d": "2026-11-30",
+   "ghim": "",
+   "nd": "Mời hội viên góp ý bố cục, màu sắc, tính năng của trang thông tin và ứng dụng hội viên.",
+   "tl": [
+    {
+     "tg": "Chị Ngọc Anh",
+     "dn": "Công ty TNHH Giải pháp số Đông Tây",
+     "d": "2026-11-30",
+     "nd": "Nên có thông báo qua Zalo khi có tin mới hoặc trả lời câu hỏi."
+    }
+   ],
+   "mau": 1
+  },
+  {
+   "cm": "Góp ý cho Hội",
+   "t": "Đề xuất mở lớp tập huấn an toàn vệ sinh lao động",
+   "tg": "Anh Trọng Nghĩa",
+   "dn": "Công ty TNHH Cơ khí Tân Phát",
+   "d": "2026-11-20",
+   "ghim": "",
+   "nd": "Nhiều doanh nghiệp nhỏ chưa tổ chức huấn luyện định kỳ. Đề nghị Hội phối hợp mở lớp chung.",
+   "tl": [],
+   "mau": 1
+  },
+  {
+   "cm": "Góp ý cho Hội",
+   "t": "Đề nghị Hội làm cầu nối với ngân hàng về gói vay ưu đãi",
+   "tg": "Anh Văn Phúc",
+   "dn": "Công ty TNHH In ấn Bao bì Phú Hưng",
+   "d": "2026-11-11",
+   "ghim": "",
+   "nd": "Hội viên cần thông tin rõ về điều kiện, lãi suất các gói vay cho doanh nghiệp nhỏ.",
+   "tl": [
+    {
+     "tg": "Ban Chấp hành",
+     "dn": "Hội Doanh nghiệp phường Bình Trưng",
+     "d": "2026-11-12",
+     "nd": "Ban Chấp hành sẽ mời đại diện ngân hàng tham gia một buổi Cà phê doanh nhân trong quý I/2027."
+    }
+   ],
+   "mau": 1
+  },
+  {
+   "cm": "Góp ý cho Hội",
+   "t": "Kiến nghị về bãi đỗ xe tải giao hàng khu vực đường lớn",
+   "tg": "Anh Quốc Bảo",
+   "dn": "Công ty TNHH Logistics Cát Lái Xanh",
+   "d": "2026-11-06",
+   "ghim": "",
+   "nd": "Xe tải giao hàng khó dừng đỗ, doanh nghiệp đề nghị Hội phản ánh với phường.",
+   "tl": [],
+   "mau": 1
+  },
+  {
+   "cm": "Góp ý cho Hội",
+   "t": "Đề xuất bản tin pháp luật hằng tháng gửi qua Zalo",
+   "tg": "Chị Mai Phương",
+   "dn": "Nhà hàng Sen Việt",
+   "d": "2026-10-31",
+   "ghim": "",
+   "nd": "Mong Hội tóm tắt quy định mới có hiệu lực mỗi tháng, ngắn gọn để chủ doanh nghiệp đọc nhanh.",
+   "tl": [
+    {
+     "tg": "Văn phòng Hội",
+     "dn": "Hội Doanh nghiệp phường Bình Trưng",
+     "d": "2026-11-01",
+     "nd": "Hội viên đăng ký nhận bản tin ở chân trang; bản tin gửi đầu mỗi tháng."
+    }
+   ],
+   "mau": 1
+  },
+  {
+   "cm": "Góp ý cho Hội",
+   "t": "Đề nghị tổ chức đoàn khảo sát thị trường tỉnh bạn",
+   "tg": "Chị Hồng Nhung",
+   "dn": "Công ty TNHH Thực phẩm Bình An",
+   "d": "2026-10-25",
+   "ghim": "",
+   "nd": "Hội viên muốn tìm hiểu thị trường các tỉnh miền Tây để mở rộng phân phối.",
+   "tl": [],
+   "mau": 1
+  },
+  {
+   "cm": "Góp ý cho Hội",
+   "t": "Góp ý mức hội phí phù hợp với hộ kinh doanh",
+   "tg": "Anh Đức Thịnh",
+   "dn": "Hộ kinh doanh Đức Thịnh",
+   "d": "2026-10-17",
+   "ghim": "",
+   "nd": "Đề nghị có mức hội phí riêng cho hộ kinh doanh, thấp hơn doanh nghiệp.",
+   "tl": [],
+   "mau": 1
+  },
+  {
+   "cm": "Góp ý cho Hội",
+   "t": "Đề xuất trang danh bạ có bộ lọc theo sản phẩm",
+   "tg": "Anh Hoàng Long",
+   "dn": "Công ty CP Xây dựng An Khang",
+   "d": "2026-10-09",
+   "ghim": "",
+   "nd": "Muốn tìm nhanh nhà cung cấp theo sản phẩm cụ thể, không chỉ theo ngành.",
+   "tl": [
+    {
+     "tg": "Văn phòng Hội",
+     "dn": "Hội Doanh nghiệp phường Bình Trưng",
+     "d": "2026-10-10",
+     "nd": "Ô tìm kiếm danh bạ đã tra được theo sản phẩm, dịch vụ hội viên khai báo."
+    }
+   ],
+   "mau": 1
+  },
+  {
+   "cm": "Góp ý cho Hội",
+   "t": "Mong Hội có chương trình kết nối sinh viên thực tập",
+   "tg": "Chị Thu Hà",
+   "dn": "Công ty TNHH Kế toán Thuế Minh Tâm",
+   "d": "2026-09-28",
+   "ghim": "",
+   "nd": "Doanh nghiệp cần sinh viên thực tập kế toán, kinh doanh; đề nghị Hội kết nối với các trường.",
+   "tl": [],
+   "mau": 1
+  },
+  {
+   "cm": "Góp ý cho Hội",
+   "t": "Đề nghị tổ chức tọa đàm về bảo vệ dữ liệu cá nhân",
+   "tg": "Chị Ngọc Anh",
+   "dn": "Công ty TNHH Giải pháp số Đông Tây",
+   "d": "2026-09-19",
+   "ghim": "",
+   "nd": "Luật Bảo vệ dữ liệu cá nhân đã có hiệu lực, doanh nghiệp nhỏ chưa biết bắt đầu từ đâu.",
+   "tl": [],
+   "mau": 1
+  },
+  {
+   "cm": "Thông báo của Hội",
+   "t": "Nội quy Diễn đàn hội viên",
+   "tg": "Ban Chấp hành",
+   "dn": "Hội Doanh nghiệp phường Bình Trưng",
+   "d": "2026-12-01",
+   "ghim": "1",
+   "nd": "Diễn đàn dành cho hội viên trao đổi kinh nghiệm kinh doanh, quản trị, chính sách và kết nối hợp tác.\n\n1. Dùng tên thật và tên doanh nghiệp khi gửi bài.\n2. Đăng đúng chuyên mục; tin mua bán, hợp tác đăng tại mục Kết nối giao thương.\n3. Không đăng thông tin cá nhân của người khác, không xúc phạm, không nội dung trái pháp luật.\n4. Bài viết được văn phòng Hội duyệt trước khi đăng; Hội có quyền gỡ bài vi phạm nội quy.\n5. Ý kiến trên diễn đàn là của người viết, không phải quan điểm chính thức của Hội.",
+   "tl": []
+  },
+  {
+   "cm": "Giao lưu hội viên",
+   "t": "Chào mừng hội viên: giới thiệu doanh nghiệp của bạn",
+   "tg": "Ban Chấp hành",
+   "dn": "Hội Doanh nghiệp phường Bình Trưng",
+   "d": "2026-12-01",
+   "ghim": "",
+   "nd": "Mời hội viên giới thiệu ngắn về doanh nghiệp: lĩnh vực, sản phẩm, dịch vụ, nhu cầu hợp tác. Văn phòng Hội sẽ tổng hợp lên Danh bạ và trang Giới thiệu doanh nghiệp hội viên.",
+   "tl": []
+  }
+ ],
+ "courses": [
+  {
+   "t": "Pháp luật lao động cho chủ doanh nghiệp: hợp đồng, kỷ luật, chấm dứt hợp đồng",
+   "lv": "Lao động",
+   "d": "",
+   "hthuc": "Tọa đàm tại văn phòng Hội",
+   "gv": "Luật sư tư vấn của Hội",
+   "phi": "Miễn phí cho hội viên",
+   "nd": ""
+  },
+  {
+   "t": "Thuế cho doanh nghiệp nhỏ và vừa: thuế suất mới, miễn thuế doanh nghiệp mới thành lập, hóa đơn điện tử",
+   "lv": "Thuế",
+   "d": "",
+   "hthuc": "Tọa đàm",
+   "gv": "",
+   "phi": "Miễn phí cho hội viên",
+   "nd": ""
+  },
+  {
+   "t": "Hợp đồng thương mại và thu hồi công nợ",
+   "lv": "Hợp đồng",
+   "d": "",
+   "hthuc": "Tọa đàm",
+   "gv": "Luật sư tư vấn của Hội",
+   "phi": "Miễn phí cho hội viên",
+   "nd": ""
+  },
+  {
+   "t": "Đọc báo cáo tài chính và chuẩn bị hồ sơ vay vốn ngân hàng",
+   "lv": "Tài chính",
+   "d": "",
+   "hthuc": "Hội thảo cùng ngân hàng đồng hành",
+   "gv": "",
+   "phi": "",
+   "nd": ""
+  },
+  {
+   "t": "Bảo vệ dữ liệu cá nhân trong doanh nghiệp theo Luật 91/2025/QH15",
+   "lv": "Dữ liệu cá nhân",
+   "d": "",
+   "hthuc": "Tọa đàm",
+   "gv": "",
+   "phi": "",
+   "nd": ""
+  },
+  {
+   "t": "An toàn lao động, phòng cháy chữa cháy cho cơ sở nhỏ",
+   "lv": "An toàn",
+   "d": "",
+   "hthuc": "Huấn luyện kết hợp thực hành",
+   "gv": "",
+   "phi": "",
+   "nd": ""
+  },
+  {
+   "t": "Chuyển đổi số: hóa đơn điện tử, chữ ký số, hợp đồng điện tử, ứng dụng AI trong điều hành",
+   "lv": "Chuyển đổi số",
+   "d": "",
+   "hthuc": "Hội thảo",
+   "gv": "",
+   "phi": "",
+   "nd": ""
+  }
+ ],
+ "partners": [],
+ "docs": [
+  {
+   "loai": "Văn bản của Hội",
+   "t": "Điều lệ Hội (Ban Chấp hành đăng bản được phê duyệt)",
+   "url": ""
+  },
+  {
+   "loai": "Văn bản của Hội",
+   "t": "Quy chế hội phí, quy chế khen thưởng (cập nhật sau)",
+   "url": ""
+  },
+  {
+   "loai": "Cổng dịch vụ của Nhà nước",
+   "t": "Cổng Dịch vụ công quốc gia",
+   "url": "https://dichvucong.gov.vn"
+  },
+  {
+   "loai": "Cổng dịch vụ của Nhà nước",
+   "t": "Cổng thông tin quốc gia về đăng ký doanh nghiệp",
+   "url": "https://dangkykinhdoanh.gov.vn"
+  },
+  {
+   "loai": "Cổng dịch vụ của Nhà nước",
+   "t": "Cổng dịch vụ công Bảo hiểm xã hội Việt Nam",
+   "url": "https://dichvucong.baohiemxahoi.gov.vn"
+  },
+  {
+   "loai": "Hệ thống hiệp hội",
+   "t": "Liên đoàn Doanh nghiệp TP. Hồ Chí Minh (HUBA)",
+   "url": "https://huba.vn"
+  }
+ ]
+}
