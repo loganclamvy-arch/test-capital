@@ -1,0 +1,268 @@
+{
+ "cfg": {
+  "ten": "Hội Doanh nghiệp phường Bình Trưng",
+  "diaChi": "Phường Bình Trưng, Thành phố Hồ Chí Minh (địa chỉ văn phòng Hội đang cập nhật)",
+  "hotline": "",
+  "zalo": "",
+  "email": "",
+  "website": "",
+  "lsTen": "Luật sư tư vấn cho hội viên – Hãng Luật Capital",
+  "lsZalo": "0918762086",
+  "lsEmail": "info@luatcapital.com",
+  "formDangKy": "",
+  "formHoi": "",
+  "zaloGroup": ""
+ },
+ "board": [
+  {
+   "cv": "Chủ tịch Hội",
+   "ten": "",
+   "dv": "",
+   "pt": "Điều hành chung, quan hệ với chính quyền phường"
+  },
+  {
+   "cv": "Phó Chủ tịch thường trực",
+   "ten": "",
+   "dv": "",
+   "pt": "Phát triển hội viên, tổ chức sự kiện"
+  },
+  {
+   "cv": "Phó Chủ tịch",
+   "ten": "",
+   "dv": "",
+   "pt": "Nhóm sản xuất"
+  },
+  {
+   "cv": "Phó Chủ tịch",
+   "ten": "",
+   "dv": "",
+   "pt": "Nhóm bất động sản, xây dựng"
+  },
+  {
+   "cv": "Phó Chủ tịch",
+   "ten": "",
+   "dv": "",
+   "pt": "Nhóm thương mại, dịch vụ"
+  },
+  {
+   "cv": "Tổng Thư ký",
+   "ten": "",
+   "dv": "",
+   "pt": "Văn phòng Hội, truyền thông, quản lý trang web"
+  },
+  {
+   "cv": "Ủy viên phụ trách pháp lý",
+   "ten": "",
+   "dv": "",
+   "pt": "Chương trình tư vấn pháp luật miễn phí cho hội viên"
+  },
+  {
+   "cv": "Ủy viên phụ trách tài chính, ngân hàng",
+   "ten": "",
+   "dv": "",
+   "pt": "Kết nối vốn, sản phẩm tín dụng cho hội viên"
+  },
+  {
+   "cv": "Ủy viên phụ trách thuế, kế toán",
+   "ten": "",
+   "dv": "",
+   "pt": "Hướng dẫn thuế, hóa đơn, báo cáo tài chính"
+  },
+  {
+   "cv": "Trưởng Ban Kiểm tra",
+   "ten": "",
+   "dv": "",
+   "pt": "Kiểm tra việc thực hiện Điều lệ, quy chế, tài chính của Hội"
+  }
+ ],
+ "members": [],
+ "news": [
+  {
+   "d": "2026-12-01",
+   "loai": "Hoạt động Hội",
+   "t": "Ra mắt trang thông tin và ứng dụng hội viên của Hội Doanh nghiệp phường Bình Trưng",
+   "tom": "Trang của Hội đi vào hoạt động với danh bạ hội viên, diễn đàn, kết nối giao thương, tin hoạt động và các gói tiện ích cho doanh nghiệp.",
+   "nd": "Trang thông tin của Hội Doanh nghiệp phường Bình Trưng là nơi hội viên giới thiệu doanh nghiệp, trao đổi trên diễn đàn, đăng nhu cầu mua bán, hợp tác và theo dõi hoạt động của Hội.\nNgoài kênh hỏi luật sư miễn phí, hội viên dùng được các gói tiện ích: biểu mẫu Word, Excel, thủ tục hành chính, cẩm nang điều hành, tình huống quản trị, công cụ tính, thông tin tài chính – ngân hàng, thuế, đào tạo và thư viện.\nHội viên có thể cài trang lên màn hình điện thoại để mở nhanh như một ứng dụng.",
+   "mau": 1
+  },
+  {
+   "d": "2026-09-15",
+   "loai": "Chính sách",
+   "t": "Kết nối ngân hàng – doanh nghiệp TP. Hồ Chí Minh: giải ngân 363 nghìn tỷ đồng, đạt 61,4% gói tín dụng",
+   "tom": "Số liệu đến cuối tháng 8/2026 của Ngân hàng Nhà nước chi nhánh Khu vực 2 về chương trình kết nối ngân hàng – doanh nghiệp trên địa bàn Thành phố.",
+   "url": "https://thitruongtaichinhtiente.vn/chuong-trinh-ket-noi-ngan-hang-doanh-nghiep-tren-dia-ban-tp-ho-chi-minh-giai-ngan-goi-tin-dung-dat-61-4-85559.html"
+  },
+  {
+   "d": "2026-08-25",
+   "loai": "Chính sách",
+   "t": "TP. Hồ Chí Minh: doanh nghiệp có thể vay đến 200 tỷ đồng, được hỗ trợ lãi suất đến 100%",
+   "tom": "Chương trình hướng tới doanh nghiệp khởi nghiệp, nhỏ và vừa, kèm bảo lãnh tín dụng; điều kiện cụ thể theo văn bản của chương trình.",
+   "url": "https://stockbiz.vn/tin-tuc/tp-ho-chi-minh-doanh-nghiep-co-the-vay-den-200-ty-dong-va-duoc-ho-tro-lai-suat-den-100/41570902"
+  },
+  {
+   "d": "2026-06-16",
+   "loai": "Tin địa phương",
+   "t": "Phường Bình Trưng: 485 doanh nghiệp thành lập mới, tổng vốn đăng ký 3.524 tỷ đồng",
+   "tom": "Từ đầu năm, thu ngân sách của phường vượt hơn 122% dự toán năm 2026; phường tập trung bồi thường, giải phóng mặt bằng Khu liên hợp thể thao quốc gia Rạch Chiếc, chuẩn bị cho đường sắt tốc độ cao Bắc – Nam, tuyến Bến Thành – Thủ Thiêm và nâng cấp đường Nguyễn Thị Định.",
+   "url": "https://www.sggp.org.vn/tap-trung-nguon-luc-day-nhanh-tien-do-cac-du-an-trong-diem-tai-phuong-binh-trung-post857627.html"
+  },
+  {
+   "d": "2026-05-29",
+   "loai": "Chính sách",
+   "t": "Quỹ Bảo lãnh tín dụng TP. Hồ Chí Minh bảo lãnh đến 100% khoản vay cho doanh nghiệp nhỏ và vừa",
+   "tom": "Điều lệ Quỹ ban hành kèm Quyết định 3204/QĐ-UBND, hiệu lực từ 29/5/2026: doanh nghiệp cần phương án khả thi, vốn chủ sở hữu tối thiểu 20%, không nợ thuế từ 01 năm trở lên, không nợ xấu và có ít nhất một biện pháp bảo đảm.",
+   "url": "https://daibieunhandan.vn/tp-ho-chi-minh-dieu-kien-nao-de-doanh-nghiep-vua-va-nho-duoc-bao-lanh-tin-dung-10419737.html"
+  },
+  {
+   "d": "2026-01-15",
+   "loai": "Chính sách",
+   "t": "Nghị định 20/2026/NĐ-CP hướng dẫn miễn thuế TNDN 03 năm cho doanh nghiệp nhỏ và vừa thành lập mới",
+   "tom": "Nghị định hướng dẫn Nghị quyết 198/2025/QH15: doanh nghiệp phải đáp ứng tiêu chí doanh nghiệp nhỏ và vừa và không thuộc trường hợp loại trừ mới được miễn thuế trong 03 năm kể từ ngày được cấp Giấy chứng nhận đăng ký doanh nghiệp lần đầu.",
+   "url": "https://sme.misa.vn/349989/nghi-quyet-198-mien-thue-tndn/"
+  },
+  {
+   "d": "2025-09-07",
+   "loai": "Tin địa phương",
+   "t": "Phường Bình Trưng thành lập Hiệp hội Doanh nghiệp, đồng hành cùng gần 7.000 doanh nghiệp",
+   "tom": "Báo Nhân Dân đưa tin phường Bình Trưng thực hiện phương châm \"Đồng hành doanh nghiệp, phục vụ nhân dân, nâng tầm đô thị\": gặp gỡ, lắng nghe doanh nghiệp, thành lập Hiệp hội Doanh nghiệp phường và phân nhóm hội viên theo lĩnh vực sản xuất, bất động sản, thương mại – dịch vụ để có chính sách hỗ trợ sát hơn.",
+   "url": "https://nhandan.vn/binh-trung-nang-tam-do-thi-post906514.html"
+  },
+  {
+   "d": "2025-07-01",
+   "loai": "Tin địa phương",
+   "t": "Phường Bình Trưng chính thức hoạt động sau sắp xếp đơn vị hành chính",
+   "tom": "Phường Bình Trưng được hình thành từ phường Bình Trưng Đông, phường Bình Trưng Tây và một phần phường An Phú (thành phố Thủ Đức cũ), hoạt động từ ngày 01/7/2025.",
+   "url": "https://thuvienphapluat.vn/phap-luat-nha-dat/phuong-binh-trung-tphcm-duoc-sap-nhap-tu-nhung-phuong-nao-cap-nhat-moi-nhat-11752.html"
+  }
+ ],
+ "events": [],
+ "deals": [],
+ "offers": [],
+ "kn": [],
+ "jobs": [],
+ "forum": [
+  {
+   "cm": "Thông báo của Hội",
+   "t": "Nội quy Diễn đàn hội viên",
+   "tg": "Ban Chấp hành",
+   "dn": "Hội Doanh nghiệp phường Bình Trưng",
+   "d": "2026-12-01",
+   "ghim": "1",
+   "nd": "Diễn đàn dành cho hội viên trao đổi kinh nghiệm kinh doanh, quản trị, chính sách và kết nối hợp tác.\n\n1. Dùng tên thật và tên doanh nghiệp khi gửi bài.\n2. Đăng đúng chuyên mục; tin mua bán, hợp tác đăng tại mục Kết nối giao thương.\n3. Không đăng thông tin cá nhân của người khác, không xúc phạm, không nội dung trái pháp luật.\n4. Bài viết được văn phòng Hội duyệt trước khi đăng; Hội có quyền gỡ bài vi phạm nội quy.\n5. Ý kiến trên diễn đàn là của người viết, không phải quan điểm chính thức của Hội.",
+   "tl": []
+  },
+  {
+   "cm": "Giao lưu hội viên",
+   "t": "Chào mừng hội viên: giới thiệu doanh nghiệp của bạn",
+   "tg": "Ban Chấp hành",
+   "dn": "Hội Doanh nghiệp phường Bình Trưng",
+   "d": "2026-12-01",
+   "ghim": "",
+   "nd": "Mời hội viên giới thiệu ngắn về doanh nghiệp: lĩnh vực, sản phẩm, dịch vụ, nhu cầu hợp tác. Văn phòng Hội sẽ tổng hợp lên Danh bạ và trang Giới thiệu doanh nghiệp hội viên.",
+   "tl": []
+  }
+ ],
+ "courses": [
+  {
+   "t": "Pháp luật lao động cho chủ doanh nghiệp: hợp đồng, kỷ luật, chấm dứt hợp đồng",
+   "lv": "Lao động",
+   "d": "",
+   "hthuc": "Tọa đàm tại văn phòng Hội",
+   "gv": "Luật sư tư vấn của Hội",
+   "phi": "Miễn phí cho hội viên",
+   "nd": ""
+  },
+  {
+   "t": "Thuế cho doanh nghiệp nhỏ và vừa: thuế suất mới, miễn thuế doanh nghiệp mới thành lập, hóa đơn điện tử",
+   "lv": "Thuế",
+   "d": "",
+   "hthuc": "Tọa đàm",
+   "gv": "",
+   "phi": "Miễn phí cho hội viên",
+   "nd": ""
+  },
+  {
+   "t": "Hợp đồng thương mại và thu hồi công nợ",
+   "lv": "Hợp đồng",
+   "d": "",
+   "hthuc": "Tọa đàm",
+   "gv": "Luật sư tư vấn của Hội",
+   "phi": "Miễn phí cho hội viên",
+   "nd": ""
+  },
+  {
+   "t": "Đọc báo cáo tài chính và chuẩn bị hồ sơ vay vốn ngân hàng",
+   "lv": "Tài chính",
+   "d": "",
+   "hthuc": "Hội thảo cùng ngân hàng đồng hành",
+   "gv": "",
+   "phi": "",
+   "nd": ""
+  },
+  {
+   "t": "Bảo vệ dữ liệu cá nhân trong doanh nghiệp theo Luật 91/2025/QH15",
+   "lv": "Dữ liệu cá nhân",
+   "d": "",
+   "hthuc": "Tọa đàm",
+   "gv": "",
+   "phi": "",
+   "nd": ""
+  },
+  {
+   "t": "An toàn lao động, phòng cháy chữa cháy cho cơ sở nhỏ",
+   "lv": "An toàn",
+   "d": "",
+   "hthuc": "Huấn luyện kết hợp thực hành",
+   "gv": "",
+   "phi": "",
+   "nd": ""
+  },
+  {
+   "t": "Chuyển đổi số: hóa đơn điện tử, chữ ký số, hợp đồng điện tử, ứng dụng AI trong điều hành",
+   "lv": "Chuyển đổi số",
+   "d": "",
+   "hthuc": "Hội thảo",
+   "gv": "",
+   "phi": "",
+   "nd": ""
+  }
+ ],
+ "partners": [],
+ "docs": [
+  {
+   "loai": "Văn bản của Hội",
+   "t": "Điều lệ Hội (Ban Chấp hành đăng bản được phê duyệt)",
+   "url": ""
+  },
+  {
+   "loai": "Văn bản của Hội",
+   "t": "Quy chế hội phí, quy chế khen thưởng (cập nhật sau)",
+   "url": ""
+  },
+  {
+   "loai": "Cổng dịch vụ của Nhà nước",
+   "t": "Cổng Dịch vụ công quốc gia",
+   "url": "https://dichvucong.gov.vn"
+  },
+  {
+   "loai": "Cổng dịch vụ của Nhà nước",
+   "t": "Cổng thông tin quốc gia về đăng ký doanh nghiệp",
+   "url": "https://dangkykinhdoanh.gov.vn"
+  },
+  {
+   "loai": "Cổng dịch vụ của Nhà nước",
+   "t": "Cổng dịch vụ công Bảo hiểm xã hội Việt Nam",
+   "url": "https://dichvucong.baohiemxahoi.gov.vn"
+  },
+  {
+   "loai": "Hệ thống hiệp hội",
+   "t": "Liên đoàn Doanh nghiệp TP. Hồ Chí Minh (HUBA)",
+   "url": "https://huba.vn"
+  },
+  {
+   "loai": "Sổ tay, cẩm nang",
+   "t": "Sổ tay tuân thủ doanh nghiệp FDI (Hãng Luật Capital)",
+   "url": "https://sites.google.com/view/sotaytuanthudoanhnghiepfdi"
+  }
+ ]
+}
