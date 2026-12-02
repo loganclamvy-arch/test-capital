@@ -601,7 +601,7 @@ main p,main li,main dd,main td,main blockquote,footer p{text-wrap:pretty}
 /* tiêu đề nhỏ (thẻ tin, thẻ tiện ích): căn đều, xếp chữ lấp đầy dòng để mép phải thẳng với đoạn văn bên dưới */
 main :is(h3,h4,h5),.chair h3,main .card h3,main a>b,main .ttR b{text-align:justify!important;text-wrap:pretty!important}
 /* tiêu đề lớn: chia dòng đều; đoạn dẫn được cân theo độ rộng tiêu đề */
-main :is(h1,h2),.page-h h1,footer h4{text-align:start!important;text-wrap:balance}
+main :is(h1,h2),.page-h h1,footer h4{text-align:start!important;text-wrap:pretty!important}
 .page-h>.wrap{max-width:none!important;padding-left:max(4vw,16px,calc((100% - 1240px)/2))!important;padding-right:max(4vw,16px,calc((100% - 1240px)/2))!important}
 .page-h p{max-width:none!important;text-wrap:pretty}
 /* một phông chữ cho toàn trang */
@@ -611,6 +611,9 @@ svg text{font-family:"Be Vietnam Pro",Arial,sans-serif}
 .page-h .sub:has(>a:nth-child(7)){display:grid!important;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px}
 .page-h .sub:has(>a:nth-child(7))>a{text-align:center!important;text-wrap:balance;display:flex;align-items:center;justify-content:center;padding:8px 8px!important;line-height:1.3;white-space:normal;font-size:14.5px}
 @media(max-width:1000px){.page-h .sub:has(>a:nth-child(7)){display:flex!important;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin}.page-h .sub:has(>a:nth-child(7))>a{flex:none;white-space:nowrap}}
+
+/* tiêu đề lớn lấp đầy dòng như đoạn văn bên dưới; đường dẫn trang không giãn chữ */
+h1,h2{text-wrap:pretty!important}.crumb,.page-h .crumb{text-align:start!important}
 /* nhóm công việc, gói quyền lợi, bảo trợ */
 .topT{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .topT a{display:grid;grid-template-columns:46px minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:14px;row-gap:2px;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;height:100%}
@@ -1344,7 +1347,7 @@ function heroA(){const N=HN6();const P=[[150,70],[490,70],[60,235],[580,235],[15
 function heroB(){const N=HN6();
  return '<section class="hB">'+PAT(17)+'<div class="wrap hBw"><div class="hBs"><svg viewBox="0 0 320 320" aria-hidden="true">'+seal(160,160,1,'hB')+'</svg></div><div class="hBt"><span class="eb">'+esc(H.cfg.ten)+'</span><h1>Đồng hành cùng doanh nghiệp Bình Trưng</h1><p>Mái nhà chung của doanh nghiệp, doanh nhân, hộ kinh doanh trên địa bàn phường: gặp gỡ, hợp tác, chia sẻ kinh nghiệm và là cầu nối với chính quyền phường.</p><div class="acts"><a class="cta" href="#dang-ky">Đăng ký hội viên</a><a class="ghost" href="#gioi-thieu">Tìm hiểu về Hội</a></div></div></div>'+
  '<div class="wrap"><div class="hBg">'+N.map(n=>'<a href="#'+n[0]+'"><span class="ni">'+ic(n[1],22)+'</span><span><b>'+n[2]+'</b><small>'+esc(n[3])+'</small></span></a>').join('')+'</div></div></section>'}
-function viewHome(){if(THEME==='J')return viewHomeJ();if(THEME==='I')return viewHomeI();if(THEME==='H')return viewHomeH();if(THEME==='G')return viewHomeG();if(THEME==='F')return viewHomeF();if(THEME==='E')return viewHomeE();if(THEME==='D')return viewHomeD();if(THEME==='C')return viewHomeC();const today=new Date().toISOString().slice(0,10);
+function viewHome(){if(THEME==='K')return viewHomeK();if(THEME==='J')return viewHomeJ();if(THEME==='I')return viewHomeI();if(THEME==='H')return viewHomeH();if(THEME==='G')return viewHomeG();if(THEME==='F')return viewHomeF();if(THEME==='E')return viewHomeE();if(THEME==='D')return viewHomeD();if(THEME==='C')return viewHomeC();const today=new Date().toISOString().slice(0,10);
  const hn=[...H.news].filter(isHoi).sort((a,b)=>b.d.localeCompare(a.d)).slice(0,3);
  const loc=[...H.news].filter(n=>newsKind(n)==='Tin địa phương').sort((a,b)=>b.d.localeCompare(a.d)).slice(0,3);
  const ev=[...H.events].filter(e=>e.d>=today).sort((a,b)=>a.d.localeCompare(b.d)).slice(0,3);
